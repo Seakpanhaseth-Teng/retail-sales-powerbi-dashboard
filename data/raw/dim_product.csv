@@ -1,0 +1,110 @@
+product_id,product_name,category,brand,list_price,unit_cost
+1,Mealea Water 500ml,Beverages,Mealea,0.27,0.1995
+2,Phka Water 500ml,Beverages,Phka,0.26,0.1926
+3,Phka Water 1.5L,Beverages,Phka,0.55,0.4143
+4,Kiri Water 1.5L,Beverages,Kiri,0.51,0.3759
+5,Everyday Cola 330ml,Beverages,Everyday,0.54,0.3998
+6,Mealea Cola 330ml,Beverages,Mealea,0.56,0.4208
+7,Everyday Orange soda 330ml,Beverages,Everyday,0.67,0.4822
+8,Romdoul Orange soda 330ml,Beverages,Romdoul,0.61,0.4412
+9,Sovanna Iced tea 500ml,Beverages,Sovanna,0.75,0.5411
+10,Everyday Iced tea 500ml,Beverages,Everyday,0.82,0.6158
+11,Phka Energy drink 250ml,Beverages,Phka,0.65,0.4666
+12,Sovanna Energy drink 250ml,Beverages,Sovanna,0.62,0.4532
+13,Everyday Iced coffee 240ml,Beverages,Everyday,0.86,0.655
+14,Sovanna Iced coffee 240ml,Beverages,Sovanna,0.84,0.6253
+15,Mealea Coconut water,Beverages,Mealea,1.01,0.7481
+16,Romdoul Coconut water,Beverages,Romdoul,1.06,0.7766
+17,Sovanna Potato chips,Snacks,Sovanna,0.99,0.6951
+18,Kiri Potato chips,Snacks,Kiri,0.8,0.5814
+19,Kiri Shrimp crackers,Snacks,Kiri,0.45,0.3244
+20,Sovanna Shrimp crackers,Snacks,Sovanna,0.53,0.3887
+21,Mealea Chocolate bar,Snacks,Mealea,0.93,0.6878
+22,Kiri Chocolate bar,Snacks,Kiri,0.85,0.6108
+23,Mealea Dried mango,Snacks,Mealea,1.96,1.3739
+24,Everyday Dried mango,Snacks,Everyday,1.66,1.1849
+25,Mealea Peanuts 100g,Snacks,Mealea,0.67,0.4696
+26,Phka Peanuts 100g,Snacks,Phka,0.66,0.4778
+27,Mealea Seaweed snack,Snacks,Mealea,0.89,0.6408
+28,Sovanna Seaweed snack,Snacks,Sovanna,0.85,0.6172
+29,Romdoul Biscuits,Snacks,Romdoul,0.99,0.7051
+30,Sovanna Biscuits,Snacks,Sovanna,1.04,0.7522
+31,Everyday Chewing gum,Snacks,Everyday,0.38,0.2743
+32,Kiri Chewing gum,Snacks,Kiri,0.41,0.2867
+33,Phka Instant noodles,Dry food,Phka,0.31,0.2473
+34,Sovanna Instant noodles,Dry food,Sovanna,0.35,0.2787
+35,Kiri Cup noodles,Dry food,Kiri,0.68,0.5538
+36,Sovanna Cup noodles,Dry food,Sovanna,0.68,0.5592
+37,Kiri Canned fish,Dry food,Kiri,1.21,0.9716
+38,Sovanna Canned fish,Dry food,Sovanna,1.1,0.9015
+39,Mealea Cereal 300g,Dry food,Mealea,3.15,2.5486
+40,Sovanna Cereal 300g,Dry food,Sovanna,3.17,2.4695
+41,Romdoul Instant porridge,Dry food,Romdoul,0.47,0.3828
+42,Phka Instant porridge,Dry food,Phka,0.57,0.4548
+43,Phka Rice noodles 400g,Dry food,Phka,1.13,0.917
+44,Kiri Rice noodles 400g,Dry food,Kiri,0.97,0.7584
+45,Mealea Steamed bun,Ready-to-eat,Mealea,1.0,0.6303
+46,Kiri Steamed bun,Ready-to-eat,Kiri,0.85,0.5113
+47,Everyday Fried rice box,Ready-to-eat,Everyday,2.15,1.3459
+48,Kiri Fried rice box,Ready-to-eat,Kiri,2.33,1.4014
+49,Romdoul Sandwich,Ready-to-eat,Romdoul,1.88,1.1934
+50,Phka Sandwich,Ready-to-eat,Phka,1.61,0.9735
+51,Everyday Grilled sausage,Ready-to-eat,Everyday,0.88,0.543
+52,Sovanna Grilled sausage,Ready-to-eat,Sovanna,0.97,0.5839
+53,Romdoul Boiled corn,Ready-to-eat,Romdoul,0.81,0.5172
+54,Mealea Boiled corn,Ready-to-eat,Mealea,0.78,0.4981
+55,Phka Rice with chicken,Ready-to-eat,Phka,2.6,1.5791
+56,Everyday Rice with chicken,Ready-to-eat,Everyday,2.24,1.4193
+57,Mealea Fresh milk 1L,Dairy and chilled,Mealea,2.62,2.0138
+58,Everyday Fresh milk 1L,Dairy and chilled,Everyday,2.3,1.7867
+59,Romdoul Yogurt cup,Dairy and chilled,Romdoul,0.66,0.4887
+60,Sovanna Yogurt cup,Dairy and chilled,Sovanna,0.65,0.489
+61,Phka Drinking yogurt,Dairy and chilled,Phka,0.69,0.532
+62,Romdoul Drinking yogurt,Dairy and chilled,Romdoul,0.76,0.572
+63,Mealea Cheese slices,Dairy and chilled,Mealea,2.35,1.7332
+64,Romdoul Cheese slices,Dairy and chilled,Romdoul,2.36,1.763
+65,Phka Tofu pack,Dairy and chilled,Phka,0.93,0.7006
+66,Everyday Tofu pack,Dairy and chilled,Everyday,1.03,0.7672
+67,Mealea Shampoo 180ml,Personal care,Mealea,2.14,1.5041
+68,Sovanna Shampoo 180ml,Personal care,Sovanna,2.36,1.6872
+69,Everyday Toothpaste,Personal care,Everyday,1.71,1.2054
+70,Phka Toothpaste,Personal care,Phka,1.64,1.1645
+71,Romdoul Soap bar,Personal care,Romdoul,0.69,0.4956
+72,Everyday Soap bar,Personal care,Everyday,0.67,0.4731
+73,Mealea Face wash,Personal care,Mealea,2.91,2.0808
+74,Sovanna Face wash,Personal care,Sovanna,3.0,2.048
+75,Kiri Deodorant,Personal care,Kiri,2.27,1.614
+76,Everyday Deodorant,Personal care,Everyday,2.86,1.9626
+77,Romdoul Sanitary pads,Personal care,Romdoul,2.0,1.3646
+78,Mealea Sanitary pads,Personal care,Mealea,1.61,1.1181
+79,Phka Dish soap,Household,Phka,1.31,0.9491
+80,Everyday Dish soap,Household,Everyday,1.2,0.8814
+81,Phka Laundry powder 800g,Household,Phka,2.46,1.7792
+82,Mealea Laundry powder 800g,Household,Mealea,2.75,1.9849
+83,Mealea Tissue roll pack,Household,Mealea,2.04,1.459
+84,Kiri Tissue roll pack,Household,Kiri,1.68,1.25
+85,Kiri Trash bags,Household,Kiri,1.5,1.1094
+86,Romdoul Trash bags,Household,Romdoul,1.36,0.9745
+87,Romdoul Mosquito spray,Household,Romdoul,3.17,2.2689
+88,Everyday Mosquito spray,Household,Everyday,2.73,2.0198
+89,Romdoul Beer can 330ml,Alcohol,Romdoul,0.8,0.6683
+90,Sovanna Beer can 330ml,Alcohol,Sovanna,0.75,0.6238
+91,Sovanna Beer bottle 640ml,Alcohol,Sovanna,1.36,1.1024
+92,Everyday Beer bottle 640ml,Alcohol,Everyday,1.37,1.1256
+93,Kiri Rice wine 500ml,Alcohol,Kiri,2.29,1.8338
+94,Everyday Rice wine 500ml,Alcohol,Everyday,2.21,1.8637
+95,Phka Fruit cider,Alcohol,Phka,1.37,1.1101
+96,Kiri Fruit cider,Alcohol,Kiri,1.43,1.1381
+97,Phone card USD 1,Phone cards,Telecom,1.0,0.9349
+98,Phone card USD 2,Phone cards,Telecom,2.0,1.8973
+99,Phone card USD 5,Phone cards,Telecom,5.0,4.7226
+100,Everyday Jasmine rice 2kg,Rice and cooking,Everyday,3.0,2.5112
+101,Romdoul Jasmine rice 2kg,Rice and cooking,Romdoul,2.85,2.4509
+102,Sovanna Cooking oil 1L,Rice and cooking,Sovanna,1.94,1.6203
+103,Romdoul Cooking oil 1L,Rice and cooking,Romdoul,2.44,2.0658
+104,Everyday Fish sauce 700ml,Rice and cooking,Everyday,1.1,0.933
+105,Sovanna Fish sauce 700ml,Rice and cooking,Sovanna,1.35,1.1947
+106,Phka Soy sauce 500ml,Rice and cooking,Phka,1.09,0.9531
+107,Mealea Soy sauce 500ml,Rice and cooking,Mealea,1.22,1.0478
+108,Sovanna Palm sugar 500g,Rice and cooking,Sovanna,1.66,1.4273
+109,Romdoul Palm sugar 500g,Rice and cooking,Romdoul,1.52,1.3226

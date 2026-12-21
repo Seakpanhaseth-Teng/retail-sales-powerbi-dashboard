@@ -1,0 +1,21 @@
+store_id,store_name,province,region,store_type,open_date,size_sqm
+1,Toul Kork,Phnom Penh,Phnom Penh,Flagship,2018-05-12,420
+2,BKK1,Phnom Penh,Phnom Penh,Flagship,2017-11-03,380
+3,Sen Sok,Phnom Penh,Phnom Penh,Standard,2019-03-22,260
+4,Chbar Ampov,Phnom Penh,Phnom Penh,Standard,2020-08-15,240
+5,Toul Tompoung,Phnom Penh,Phnom Penh,Express,2019-10-01,140
+6,Chroy Changvar,Phnom Penh,Phnom Penh,Standard,2021-06-19,250
+7,Mean Chey,Phnom Penh,Phnom Penh,Express,2021-02-27,130
+8,Dangkao,Phnom Penh,Phnom Penh,Standard,2023-08-05,230
+9,Siem Reap Central,Siem Reap,Siem Reap,Flagship,2018-09-14,350
+10,Siem Reap Airport Road,Siem Reap,Siem Reap,Standard,2020-01-18,220
+11,Siem Reap Wat Bo,Siem Reap,Siem Reap,Express,2021-11-06,120
+12,Battambang Market,Battambang,Northwest,Standard,2019-07-27,260
+13,Battambang East,Battambang,Northwest,Express,2024-07-06,130
+14,Serei Saophoan,Banteay Meanchey,Northwest,Standard,2021-04-03,210
+15,Sihanoukville Ochheuteal,Preah Sihanouk,Coast,Standard,2019-12-07,240
+16,Sihanoukville Port,Preah Sihanouk,Coast,Express,2022-03-12,130
+17,Kampot Riverside,Kampot,Coast,Express,2024-03-02,140
+18,Kampong Cham,Kampong Cham,Southeast,Standard,2020-10-10,230
+19,Ta Khmau,Kandal,Southeast,Standard,2021-08-21,240
+20,Takeo,Takeo,Southeast,Express,2025-02-08,140
